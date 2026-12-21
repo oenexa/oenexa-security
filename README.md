@@ -24,9 +24,7 @@ oenexa-security/
 ```
 
 ## Documentation
-- [Documentation Index](docs/README.md)
-- [Architecture](docs/ARCHITECTURE.md)
-- [API Specification](docs/API.md)
-- [Changelog](docs/CHANGELOG.md)
-- [Security](docs/SECURITY.md)
-- [Roadmap](docs/ROADMAP.md)
+- [Architecture & Operations Baseline](docs/ARCHITECTURE.md)
+- [SOC 2 Type II Controls](compliance/soc2-type2-controls.md)
+- [GDPR Data Sovereignty](compliance/gdpr-data-sovereignty.md)
+- [SEV-1 Incident Response Playbook](playbooks/sev1-incident-response.md)
